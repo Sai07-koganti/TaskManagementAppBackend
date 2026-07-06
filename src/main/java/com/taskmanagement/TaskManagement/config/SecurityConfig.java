@@ -60,7 +60,7 @@ public class SecurityConfig {
         config.setAllowedOrigins(
                 List.of(
                         "http://localhost:5173",
-                        "https://task-management--app.vercel.app/"
+                        "https://task-management--app.vercel.app"
                 )
         );
 
